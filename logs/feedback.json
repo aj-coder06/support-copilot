@@ -1,0 +1,26 @@
+[
+  {
+    "query": "refund not received",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "feedback": "correct",
+    "timestamp": "2026-05-05 21:38:35.340465"
+  },
+  {
+    "query": "app keeps crashing",
+    "answer": "App keeps crashing Try reinstalling the app or updating to the latest version",
+    "feedback": "correct",
+    "timestamp": "2026-05-05 21:38:35.407511"
+  },
+  {
+    "query": "how to contact support",
+    "answer": "How to contact support? You can contact support via email at support@company",
+    "feedback": "correct",
+    "timestamp": "2026-05-05 21:38:35.486268"
+  },
+  {
+    "query": "i forgot my password",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions",
+    "feedback": "correct",
+    "timestamp": "2026-05-05 21:38:35.545260"
+  }
+]

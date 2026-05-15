@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "answer": "Go to login page, click 'Forgot Password', follow email instructions."
+  },
+  {
+    "question": "How to contact support?",
+    "answer": "You can contact support via email at support@company.com."
+  },
+  {
+    "question": "Refund policy?",
+    "answer": "Refunds are processed within 5-7 business days after approval."
+  },
+  {
+    "question": "Payment failed issue",
+    "answer": "Ensure sufficient balance and retry. Contact bank if issue persists."
+  },
+  {
+  "question": "App keeps crashing",
+  "answer": "Try reinstalling the app or updating to the latest version."
+},
+{
+  "question": "How to contact support",
+  "answer": "You can contact support via email at support@company.com."
+}
+]

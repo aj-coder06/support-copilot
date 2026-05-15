@@ -1,0 +1,18 @@
+[
+  {"query": "I forgot my password", "intent": "account"},
+  {"query": "reset password not working", "intent": "account"},
+  {"query": "can't login to my account", "intent": "account"},
+
+  {"query": "refund not received", "intent": "billing"},
+  {"query": "payment failed again", "intent": "billing"},
+  {"query": "charged twice", "intent": "billing"},
+  {"query": "need refund for my purchase", "intent": "billing"},
+
+  {"query": "app keeps crashing", "intent": "technical"},
+  {"query": "bug in the app", "intent": "technical"},
+  {"query": "app not loading", "intent": "technical"},
+
+  {"query": "how to contact support", "intent": "general"},
+  {"query": "customer care number", "intent": "general"},
+  {"query": "support email address", "intent": "general"}
+]

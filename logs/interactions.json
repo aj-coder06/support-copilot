@@ -1,0 +1,298 @@
+[
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:10:35.850143"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "Payment failed issue Ensure sufficient balance and retry. Contact bank if issue persists.. How to contact support? You can contact support via email at support@company.com.",
+    "timestamp": "2026-05-05 21:10:35.876560"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "Contact bank if issue persists",
+    "timestamp": "2026-05-05 21:10:35.918522"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions.. How to contact support? You can contact support via email at support@company.com.",
+    "timestamp": "2026-05-05 21:10:35.954291"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": 0.3196209194002386,
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:10:35.991472"
+  },
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:18:11.635506"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Payment failed issue Ensure sufficient balance and retry. Contact bank if issue persists.",
+    "timestamp": "2026-05-05 21:18:11.691056"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Contact bank if issue persists",
+    "timestamp": "2026-05-05 21:18:11.727484"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions.",
+    "timestamp": "2026-05-05 21:18:11.767636"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": "0.3196209194002386",
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:18:11.804502"
+  },
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:20:58.941352"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Payment failed issue Ensure sufficient balance and retry. Contact bank if issue persists.",
+    "timestamp": "2026-05-05 21:20:58.978822"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Contact bank if issue persists",
+    "timestamp": "2026-05-05 21:20:59.011863"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions.",
+    "timestamp": "2026-05-05 21:20:59.044403"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": "0.3196209194002386",
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:20:59.079422"
+  },
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:23:20.210087"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "App keeps crashing Try reinstalling the app or updating to the latest version",
+    "timestamp": "2026-05-05 21:23:20.258003"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "How to contact support You can contact support via email at support@company. Contact bank if issue persists",
+    "timestamp": "2026-05-05 21:23:20.290132"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions.",
+    "timestamp": "2026-05-05 21:23:20.324921"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": "0.3196209194002386",
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:23:20.356685"
+  },
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:24:32.314025"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "App keeps crashing Try reinstalling the app or updating to the latest version",
+    "timestamp": "2026-05-05 21:24:32.350651"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "How to contact support? You can contact support via email at support@company.com.",
+    "timestamp": "2026-05-05 21:24:32.387183"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": "0.9",
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions.",
+    "timestamp": "2026-05-05 21:24:32.424747"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": "0.3196209194002386",
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:24:32.463055"
+  },
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:29:39.158408"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "App keeps crashing Try reinstalling the app or updating to the latest version",
+    "timestamp": "2026-05-05 21:29:39.195128"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "How to contact support? You can contact support via email at support@company",
+    "timestamp": "2026-05-05 21:29:39.222752"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions",
+    "timestamp": "2026-05-05 21:29:39.256728"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": 0.3196209194002386,
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:29:39.291532"
+  },
+  {
+    "query": "refund not received",
+    "intent": "billing",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "Customers can request refunds within 7 days of purchase. Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:38:35.336461"
+  },
+  {
+    "query": "app keeps crashing",
+    "intent": "technical",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "App keeps crashing Try reinstalling the app or updating to the latest version",
+    "timestamp": "2026-05-05 21:38:35.361536"
+  },
+  {
+    "query": "how to contact support",
+    "intent": "general",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "How to contact support? You can contact support via email at support@company",
+    "timestamp": "2026-05-05 21:38:35.454494"
+  },
+  {
+    "query": "i forgot my password",
+    "intent": "account",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions",
+    "timestamp": "2026-05-05 21:38:35.523402"
+  },
+  {
+    "query": "random unknown issue",
+    "intent": "billing",
+    "confidence": 0.3196209194002386,
+    "action": "escalate",
+    "message": "Escalated to human support",
+    "timestamp": "2026-05-05 21:38:35.575278"
+  },
+  {
+    "query": "i want a refund",
+    "intent": "billing",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "Refund policy? Refunds are processed within 5-7 business days after approval",
+    "timestamp": "2026-05-05 21:45:41.819746"
+  },
+  {
+    "query": "cannot login",
+    "intent": "account",
+    "confidence": 0.9,
+    "action": "resolve",
+    "answer": "How do I reset my password? Go to login page, click 'Forgot Password', follow email instructions",
+    "timestamp": "2026-05-05 21:46:08.297603"
+  }
+]
